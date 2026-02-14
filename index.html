@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta>
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>Student Management & Analytics Dashboard</h1>
+
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name" required>
+        <input type="number" id="marks" placeholder="Marks" required>
+        <button type="submit">Add Student</button>
+    </form>
+
+    <h2>Student List</h2>
+    <ul id="studentList"></ul>
+
+    <div class="analytics">
+        <p id="totalStudents">Total Students: 0</p>
+        <p id="averageMarks">Average Marks: 0</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

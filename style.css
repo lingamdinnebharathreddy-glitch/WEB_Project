@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 30px;
+}
+
+.dashboard {
+    background: white;
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    width: 45%;
+}
+
+button {
+    padding: 8px 15px;
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f4f6ff;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.analytics {
+    background: #eef2ff;
+    padding: 12px;
+    margin-top: 15px;
+}
